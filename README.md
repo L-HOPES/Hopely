@@ -25,8 +25,15 @@ Hopely — это прототип модульного антивирусног
 
 📂 АРХИТЕКТУРА ПРОЕКТА
 
-Show Code
-Download diagram SVG
+Hopely/
+launcher/ - # Графический интерфейс (tkinter) и точка входа
+cli/ - # Модуль запуска из командной строки
+config/ - # Пороги энтропии, весов риска и настройки окружения (.env)
+static/ - # Статический анализ (pefile, capstone, yara-x)
+dynamic/ - # Песочница (Windows Job Object) и сбор телеметрии (psutil)
+ai/ - # Формирование промптов и запросы к API нейросетей
+models/ - # Логика скоринга и генерации JSON-отчётов
+rules/ - # База YARA-правил и сигнатур
 
 🚀 УСТАНОВКА И ЗАПУСК
 
@@ -50,10 +57,21 @@ Use code with caution.
 
 Проект разработан исключительно в образовательных и исследовательских целях. Текущая версия песочницы использует изоляцию на уровне процессов ОС (Windows Job Object), а не полноценную виртуальную машину. Не запускайте реальное вредоносное ПО на основной рабочей системе и не используйте Hopely в качестве единственного средства защиты ПК.
 
-🇬🇧 DESCRIPTION
+ en DESCRIPTION
 
 Hopely is a modular antivirus scanner prototype for Windows that combines static executable (.exe) analysis, behavioral monitoring in an isolated process container, and Large Language Model (LLM) threat evaluation.
 The project demonstrates how combining low-level PE header parsing, high-speed YARA rules, and AI reasoning can detect obfuscated and zero-day threats without relying on massive local signature databases.
+
+Hopely/
+launcher/ - # Графический интерфейс (tkinter) и точка входа
+cli/ - # Модуль запуска из командной строки
+config/ - # Пороги энтропии, весов риска и настройки окружения (.env)
+static/ - # Статический анализ (pefile, capstone, yara-x)
+dynamic/ - # Песочница (Windows Job Object) и сбор телеметрии (psutil)
+ai/ - # Формирование промптов и запросы к API нейросетей
+models/ - # Логика скоринга и генерации JSON-отчётов
+rules/ - # База YARA-правил и сигнатур
+
 
 ✨ KEY FEATURES
 
